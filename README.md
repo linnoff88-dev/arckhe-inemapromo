@@ -1,24 +1,24 @@
-[![arckhe-inemapromo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemapromo/)
+[![arckhe-promo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-promo/)
 
-# arckhe-inemapromo — ARCKHÉ AI
+# arckhe-promo — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-inemapromo/
+**URL:** https://linnoff88-dev.github.io/arckhe-promo/
 
 ## Estrutura
 
 | Pasta | Conteúdo |
 |---|---|
 | `critica/` | Conteúdo publicado |
-| `inema/` | Conteúdo publicado |
+| `ARCKHÉ/` | Conteúdo publicado |
 | `intelecto4d/` | Conteúdo publicado |
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-inemapromo/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-inemapromo)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-promo/)
+- [Repositório](https://github.com/linnoff88-dev/arckhe-promo)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-inemapromo](https://github.com/linnoff88-dev/arckhe-inemapromo)
+ARCKHÉ AI · [linnoff88-dev/arckhe-promo](https://github.com/linnoff88-dev/arckhe-promo)
