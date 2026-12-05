@@ -1,96 +1,73 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ARCKHÉ AI — landpages de divulgação (2 versões)</title>
-<meta name="description" content="Duas versões de landing page para divulgar o ARCKHÉ AI, a maior plataforma gratuita de educação em IA do Brasil, mantida pela comunidade.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --paper: oklch(0.972 0.012 78);
-    --panel: oklch(0.945 0.016 78);
-    --ink: oklch(0.22 0.02 60);
-    --coral: oklch(0.63 0.2 32);
-    --indigo: oklch(0.45 0.13 285);
-    --hearth: oklch(0.66 0.16 56);
-    --muted: oklch(0.46 0.02 65);
-    --faint: oklch(0.58 0.018 65);
-    --line: oklch(0.22 0.02 60 / 0.16);
-    --line-2: oklch(0.22 0.02 60 / 0.3);
-    --ease: cubic-bezier(.2,.7,.2,1);
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{-webkit-font-smoothing:antialiased}
-  body{background:var(--paper);color:var(--ink);font-family:'Schibsted Grotesk',sans-serif;line-height:1.6;min-height:100vh}
-  a{color:inherit;text-decoration:none}::selection{background:var(--coral);color:var(--paper)}
-  .display{font-family:'Archivo',sans-serif;font-weight:900;letter-spacing:-.025em;line-height:1}
-  .wrap{max-width:1040px;margin:0 auto;padding:clamp(46px,9vh,104px) clamp(22px,6vw,40px)}
-  header .kick{font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--coral)}
-  header h1{font-size:clamp(2.2rem,6vw,3.8rem);margin-top:20px;max-width:16ch}
-  header p{color:var(--muted);margin-top:18px;max-width:60ch;font-size:1.06rem}
-
-  .pair{margin-top:50px;display:grid;gap:16px}
-  @media(min-width:740px){.pair{grid-template-columns:repeat(3,1fr)}}
-  .opt{display:flex;flex-direction:column;border:1.5px solid var(--line-2);border-radius:10px;padding:28px;transition:transform .4s var(--ease),border-color .4s}
-  .opt:hover{transform:translateY(-4px)}
-  .opt.a:hover{border-color:var(--coral)} .opt.b:hover{border-color:var(--indigo)} .opt.c:hover{border-color:var(--hearth)}
-  .opt .tag{font-weight:600;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
-  .opt.a .tag{color:var(--coral)} .opt.b .tag{color:var(--indigo)} .opt.c .tag{color:var(--hearth)}
-  .opt h2{font-family:'Archivo';font-weight:900;font-size:1.5rem;margin-top:12px}
-  .opt p{color:var(--muted);font-size:.94rem;margin-top:8px;flex:1}
-  .opt .open{margin-top:22px;font-weight:600;font-size:.92rem}
-  .opt.a .open{color:var(--coral)} .opt.b .open{color:var(--indigo)} .opt.c .open{color:var(--hearth)}
-
-  .more{margin-top:46px;border-top:1px solid var(--line);padding-top:24px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
-  .more .lbl{font-weight:600;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);width:100%}
-  .more a{font-weight:500;font-size:.95rem;color:var(--muted)} .more a:hover{color:var(--ink)}
-  footer{color:var(--faint);font-size:.86rem;margin-top:46px;border-top:1px solid var(--line);padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-  footer .brand{font-family:'Archivo';font-weight:900;color:var(--ink)}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <p class="kick">ARCKHÉ AI · divulgação</p>
-    <h1 class="display">Três landpages para divulgar a plataforma.</h1>
-    <p>Três versões para promover o ARCKHÉ AI, a maior plataforma gratuita de educação em IA do Brasil, mantida pela comunidade. Mesmo conteúdo, três vozes visuais. Abra as três e escolha.</p>
-  </header>
-
-  <div class="pair">
-    <a class="opt a" href="movimento.html">
-      <div class="tag">Versão A · Movimento</div>
-      <h2>Clara e editorial</h2>
-      <p>Papel quente, tipografia forte, acento coral e um letreiro com os cursos reais passando. Energia de movimento e comunidade.</p>
-      <div class="open">Abrir versão A →</div>
-    </a>
-    <a class="opt b" href="rede.html">
-      <div class="tag">Versão B · Rede viva</div>
-      <h2>Escura e conectada</h2>
-      <p>Índigo profundo com uma constelação de nós que se ligam ao seu cursor. A plataforma como uma rede viva de conhecimento.</p>
-      <div class="open">Abrir versão B →</div>
-    </a>
-    <a class="opt c" href="casa-segura.html">
-      <div class="tag">Versão C · Casa segura</div>
-      <h2>O iglu da comunidade</h2>
-      <p>Um iglu de gelo 3D, quente por dentro, no inverno da IA. A plataforma como o abrigo onde a comunidade se prepara junta.</p>
-      <div class="open">Abrir versão C →</div>
-    </a>
-  </div>
-
-  <div class="more">
-    <span class="lbl">Mais</span>
-    <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Plataforma oficial (ARCKHÉ AI)</a>
-    <a href="../">Outras landpages do repo</a>
-  </div>
-
-  <footer>
-    <span class="brand">ARCKHÉ AI</span>
-    <span>© <span id="yr"></span> Comunidade ARCKHÉ</span>
-  </footer>
-</div>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>ARCKHÉ AI — landpages de divulgação (2 versões)</title> <meta name="description" content="Duas versões de landing page para divulgar o ARCKHÉ AI, a maior plataforma gratuita de educação em IA do Brasil, mantida pela comunidade."> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Schibsted+Grotesk:wght@400;500;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"> <style>:root{--paper:oklch(0.972 0.012 78);--panel:oklch(0.945 0.016 78);--ink:oklch(0.22 0.02 60);--coral:oklch(0.63 0.2 32);--indigo:oklch(0.45 0.13 285);--hearth:oklch(0.66 0.16 56);--muted:oklch(0.46 0.02 65);--faint:oklch(0.58 0.018 65);--line:oklch(0.22 0.02 60 / 0.16);--line-2:oklch(0.22 0.02 60 / 0.3);--ease:cubic-bezier(.2,.7,.2,1)}*{margin:0;padding:0;box-sizing:border-box}html{-webkit-font-smoothing:antialiased}body{background:var(--paper);color:var(--ink);font-family:'Schibsted Grotesk',sans-serif;line-height:1.6;min-height:100vh}a{color:inherit;text-decoration:none}::selection{background:var(--coral);color:var(--paper)}.display{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.025em;line-height:1}.wrap{max-width:1040px;margin:0 auto;padding:clamp(46px,9vh,104px) clamp(22px,6vw,40px)}header .kick{font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--coral)}header h1{font-size:clamp(2.2rem,6vw,3.8rem);margin-top:20px;max-width:16ch}header p{color:var(--muted);margin-top:18px;max-width:60ch;font-size:1.06rem}.pair{margin-top:50px;display:grid;gap:16px}@media(min-width:740px){.pair{grid-template-columns:repeat(3,1fr)}}.opt{display:flex;flex-direction:column;border:1.5px solid var(--line-2);border-radius:10px;padding:28px;transition:transform .4s var(--ease),border-color .4s}.opt:hover{transform:translateY(-4px)}.opt.a:hover{border-color:var(--coral)}.opt.b:hover{border-color:var(--indigo)}.opt.c:hover{border-color:var(--hearth)}.opt .tag{font-weight:600;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}.opt.a .tag{color:var(--coral)}.opt.b .tag{color:var(--indigo)}.opt.c .tag{color:var(--hearth)}.opt h2{font-family:Archivo;font-weight:900;font-size:1.5rem;margin-top:12px}.opt p{color:var(--muted);font-size:.94rem;margin-top:8px;flex:1}.opt .open{margin-top:22px;font-weight:600;font-size:.92rem}.opt.a .open{color:var(--coral)}.opt.b .open{color:var(--indigo)}.opt.c .open{color:var(--hearth)}.more{margin-top:46px;border-top:1px solid var(--line);padding-top:24px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}.more .lbl{font-weight:600;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);width:100%}.more a{font-weight:500;font-size:.95rem;color:var(--muted)}.more a:hover{color:var(--ink)}footer{color:var(--faint);font-size:.86rem;margin-top:46px;border-top:1px solid var(--line);padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}footer .brand{font-family:Archivo;font-weight:900;color:var(--ink)}/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F6F1E7;--bg2:#EFE8D8;--panel:#FFFFFF;--ink:#2A2620;--ink-soft:#463F33;--muted:#736A58;--faint:#9A9182;--line:#E4DAC7;--line2:#D7CBB2;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-theme=sepia]{--bg:#ECE0C9;--bg2:#E4D6BB;--panel:#F5ECD7;--ink:#43331F;--ink-soft:#5A4A34;--muted:#7C6A50;--faint:#9C8A6C;--line:#D8C8A9;--line2:#C9B792;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito] .wrap{max-width:920px}html[data-line-width="70"],html[data-line-width=largo] .wrap{max-width:1240px}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="wrap"> <header> <p class="kick">ARCKHÉ AI · divulgação</p> <h1 class="display">Três landpages para divulgar a plataforma.</h1> <p>Três versões para promover o ARCKHÉ AI, a maior plataforma gratuita de educação em IA do Brasil, mantida pela comunidade. Mesmo conteúdo, três vozes visuais. Abra as três e escolha.</p> </header> <div class="pair"> <a class="opt a" href="movimento.html"> <div class="tag">Versão A · Movimento</div> <h2>Clara e editorial</h2> <p>Papel quente, tipografia forte, acento coral e um letreiro com os cursos reais passando. Energia de movimento e comunidade.</p> <div class="open">Abrir versão A →</div> </a> <a class="opt b" href="rede.html"> <div class="tag">Versão B · Rede viva</div> <h2>Escura e conectada</h2> <p>Índigo profundo com uma constelação de nós que se ligam ao seu cursor. A plataforma como uma rede viva de conhecimento.</p> <div class="open">Abrir versão B →</div> </a> <a class="opt c" href="casa-segura.html"> <div class="tag">Versão C · Casa segura</div> <h2>O iglu da comunidade</h2> <p>Um iglu de gelo 3D, quente por dentro, no inverno da IA. A plataforma como o abrigo onde a comunidade se prepara junta.</p> <div class="open">Abrir versão C →</div> </a> </div> <div class="more"> <span class="lbl">Mais</span> <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Plataforma oficial (ARCKHÉ AI)</a> <a href="../">Outras landpages do repo</a> </div> <footer> <span class="brand">Arckhé</span> <span>© <span id="yr"></span> Comunidade ARCKHÉ</span> </footer> </div> <script>document.getElementById('yr').textContent=new Date().getFullYear();</script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
